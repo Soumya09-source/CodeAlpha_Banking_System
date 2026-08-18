@@ -1,0 +1,10 @@
+# Local banking data
+accounts.txt
+customers.txt
+ids.txt
+
+# Compiled executable
+main
+
+# macOS files
+.DS_Store
